@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Nguyen Van A",
+      "email": "nguyenvana@gmail.com",
+      "phone": "963356543",
+      "avatar": "https://example.com/avatar/a.jpg",
+      "dateOfBirth": "1998-05-15T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Nguyen Xuan Anh",
+      "email": "nguyenxuananh@gmail.com",
+      "phone": "654645",
+      "avatar": "https://example.com/avatar/b.jpg",
+      "dateOfBirth": "1998-05-15T00:00:00.000Z"
+    }
+  ],
+
+  "accounts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "username": "nguyenvana",
+      "password": "abc123456",
+      "status": "active",
+      "lastLogin": "2026-04-07T08:15:30.000Z",
+      "createdAt": "1998-05-15T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "username": "xuananh",
+      "password": "xyz987654",
+      "status": "active",
+      "lastLogin": "2026-04-08T14:22:10.000Z",
+      "createdAt": "1999-07-21T00:00:00.000Z"
+    }
+  ]
+}
